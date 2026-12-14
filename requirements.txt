@@ -1,0 +1,3 @@
+# Core runtime (CLI, local web UI, hybrid retrieval, Ollama client) uses Python 3.10+ stdlib only.
+# Optional dependency required only when indexing custom PDF documents via asistente/extraer_libro.py:
+pypdf>=5.0.0

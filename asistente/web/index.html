@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistente de Reingeniería de Procesos</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Asistente de Reingeniería de Procesos</h1>
+    <p class="sub">Local · sin Internet · UNLaR · la validación final es suya</p>
+  </header>
+  <main>
+    <section id="chat-col">
+      <div id="mensajes"></div>
+      <form id="form">
+        <textarea id="entrada" rows="3" placeholder="Escribí acá. /ayuda para comandos."></textarea>
+        <p class="nota">No ingreses datos personales ni confidenciales: describí el proceso con roles, no con nombres de personas.</p>
+        <div class="acciones">
+          <button type="submit" id="enviar">Enviar</button>
+          <button type="button" id="btn-avanzar">Avanzar etapa</button>
+          <button type="button" id="btn-informe">Exportar informe</button>
+          <button type="button" id="btn-sesion">Exportar sesión</button>
+          <button type="button" id="btn-nuevo">Nueva sesión</button>
+        </div>
+      </form>
+    </section>
+    <aside>
+      <div class="panel">
+        <h2>Fuentes adicionales</h2>
+        <label class="switch">
+          <input type="checkbox" id="chk-fuentes">
+          <span>Autorizar conocimiento extra (no verificado)</span>
+        </label>
+        <p class="nota">Sin tilde, solo el libro. Este programa no consulta la web.</p>
+        <label>Pegar un .txt propio:</label>
+        <textarea id="extra-txt" rows="4" placeholder="Texto adicional…"></textarea>
+        <input id="extra-nombre" placeholder="nombre.txt">
+        <button type="button" id="btn-agregar">Agregar fuente</button>
+      </div>
+      <div class="panel">
+        <h2>Ficha del proceso</h2>
+        <pre id="ficha"></pre>
+      </div>
+      <div class="panel">
+        <h2>Citas usadas</h2>
+        <div id="citas"><p class="nota">Todavía no hay citas.</p></div>
+      </div>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

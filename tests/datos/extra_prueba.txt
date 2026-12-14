@@ -1,0 +1,7 @@
+Protocolo interno UNLaR-ZX-99 (documento de prueba, no forma parte del libro).
+
+El trámite "Protocolo UNLaR-ZX-99" establece que toda solicitud de mesa especial
+debe registrarse en un cuaderno de papel sellado y luego transcribirse a una planilla
+Excel el día viernes. El responsable único es la Bedelía Central.
+
+Este texto sirve para probar /agregar como fuente adicional.

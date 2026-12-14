@@ -1,0 +1,19 @@
+{
+  "ollama_url": "http://127.0.0.1:11434",
+  "modelo_chat": "qwen2.5:7b-instruct",
+  "modelo_chat_ligero": "qwen2.5:3b-instruct",
+  "modelo_embeddings": "bge-m3",
+  "temperature": 0.1,
+  "repeat_penalty": 1.1,
+  "num_ctx": 8192,
+  "top_k": 6,
+  "umbral_relevancia": 0.38,
+  "hibrido_alpha": 0.58,
+  "umbral_lexico": 1,
+  "turnos_historial": 6,
+  "offset_paginas": 10,
+  "web_host": "127.0.0.1",
+  "web_puerto": 8765,
+  "tam_fragmento": 900,
+  "solape_fragmento": 140
+}

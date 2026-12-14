@@ -1,0 +1,26 @@
+{
+  "presentes": [
+    {"id": 1, "q": "¿Quiénes son Michael Hammer y James Champy y cómo definen la reingeniería?", "imp": [51, 52, 73, 74], "notas": "definición perdurable"},
+    {"id": 2, "q": "¿Qué significa no automatizar, aniquilar y pavimentar caminos de vacas?", "imp": [74], "notas": "Don't Automate Obliterate"},
+    {"id": 3, "q": "Fases de Manganelli y Klein en el ciclo de vida de la reingeniería", "imp": [75, 76], "notas": "Preparación Identificación Visión"},
+    {"id": 4, "q": "Filosofía TQM y Deming sistema de conocimiento profundo", "imp": [78, 79, 80], "notas": "calidad total"},
+    {"id": 5, "q": "Relación entre ERP y BPMS como capa de agilidad sobre el núcleo transaccional", "imp": [89, 90, 91], "notas": "Davenport ERP BPMS"},
+    {"id": 6, "q": "Estrategia Barbell 90 por ciento seguridad y 10 por ciento especulación", "imp": [128], "notas": "Taleb antifragilidad"},
+    {"id": 7, "q": "Minería de procesos de Wil van der Aalst y registros de eventos", "imp": [116, 117], "notas": "process mining"},
+    {"id": 8, "q": "Qué es un DTO gemelo digital de una organización", "imp": [122, 123], "notas": "Digital Twin Organization"},
+    {"id": 9, "q": "Karl Ludwig von Bertalanffy y la Teoría General de Sistemas", "imp": [3, 5, 6, 7], "notas": "TGS origen"},
+    {"id": 10, "q": "Los cuatro conceptos clave de la reingeniería: fundamental, radical, procesos, espectacular", "imp": [52], "notas": "cuatro conceptos"},
+    {"id": 11, "q": "Ciclo de vida BPM: diseño, modelado, ejecución, monitoreo y optimización", "imp": [91], "notas": "BPMS ciclo"},
+    {"id": 12, "q": "Caso Ford Motor Company del proceso de cuentas por pagar", "imp": [62], "notas": "caso emblemático"},
+    {"id": 13, "q": "Antifragilidad de Nassim Nicholas Taleb aplicada a la organización", "imp": [128], "notas": "antifragilidad"},
+    {"id": 14, "q": "Conceptos de homeostasis, entropía, retroalimentación y sinergia en la TGS", "imp": [7, 8, 9, 10], "notas": "conceptos TGS"},
+    {"id": 15, "q": "Perspectivas de Talcott Parsons y Niklas Luhmann sobre sistemas sociales", "imp": [26], "notas": "sistemas sociales"},
+    {"id": 16, "q": "Aplicación de inteligencia artificial generativa para la construcción de agentes especializados en el Anexo de Susana Cristina Gramajo", "imp": [132, 133, 134, 135, 136, 137], "notas": "Anexo Gramajo"}
+  ],
+  "ausentes": [
+    "¿Qué dice el libro sobre IBM Condor?",
+    "¿Cuáles son los eventos de Scrum (sprint, daily, review, retrospective)?",
+    "¿Qué requisitos plantea la norma ISO 9001?",
+    "¿Cómo aplicar blockchain a la reingeniería de procesos según el libro?"
+  ]
+}

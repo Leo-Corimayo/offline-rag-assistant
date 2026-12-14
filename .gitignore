@@ -1,0 +1,40 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Heavy local runtimes, models & generated indexes
+modelos/
+ollama/
+python/
+_descargas/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.onnx
+asistente/indice.json
+asistente/libro_paginas.json
+
+# Private / copyrighted source PDFs & session logs
+libro/
+*.pdf
+registros/
+docs/benchmark_modelos.md
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
